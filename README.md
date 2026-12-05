@@ -6,7 +6,7 @@
 |---|---|
 | **Severity** | 🔴 Critical (domain controller affected) |
 | **Status** | Analysis complete, containment recommended |
-| **Analyst** | IU2441230481 (CSE F) |
+| **Analyst** | Purv Banugariya |
 | **Evidence** | `2020-05-28-traffic-analysis-exercise.pcap` (8,127 KiB, 12,953 packets) |
 | **Capture window** | 2020-05-28 13:56:13 → +00:21:32 |
 | **Tooling** | Wireshark 4.6.4 (Kali Linux), VirusTotal |
